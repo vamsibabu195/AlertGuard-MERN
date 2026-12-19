@@ -80,59 +80,8 @@ AlertGuard follows a three-tier MERN stack architecture.
 
 ### Project Folder Structure
 
-```text
-AlertGuard/
-│
-├── backend/
-│   ├── config/
-│   │   └── db.js
-│   │
-│   ├── controllers/
-│   │   ├── alertController.js
-│   │   ├── authController.js
-│   │   ├── dashboardController.js
-│   │   └── incidentController.js
-│   │
-│   ├── middlewares/
-│   │   ├── authMiddleware.js
-│   │   ├── errorHandler.js
-│   │   ├── roleMiddleware.js
-│   │   └── validateObjectId.js
-│   │
-│   ├── models/
-│   │   ├── Alert.js
-│   │   ├── Incident.js
-│   │   └── User.js
-│   │
-│   ├── routes/
-│   │   ├── alertRoutes.js
-│   │   ├── authRoutes.js
-│   │   ├── dashboardRoutes.js
-│   │   └── incidentRoutes.js
-│   │
-│   ├── utils/
-│   ├── validators/
-│   ├── config/
-│   ├── server.js
-│   ├── package.json
-│   └── .env.example
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── App.jsx
-│   │   ├── Alerts.jsx
-│   │   ├── Analytics.jsx
-│   │   ├── Incidents.jsx
-│   │   └── main.jsx
-│   │
-│   ├── package.json
-│   └── vite.config.js
-│
-├── .gitignore
-└── README.md
-```
+![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/81906bbf63dd35bbaa35d3dd87ca06967ca7445f/s1.png)
+
 
 ## 5. Setup and Installation
 
