@@ -1,0 +1,341 @@
+
+/* ANALYTICS PAGE */
+
+.analytics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #f1f5f9;
+}
+
+/* INTRO */
+
+.analytics-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: linear-gradient(110deg, #172554, #312e81);
+  border: 1px solid #3730a3;
+  border-radius: 13px;
+}
+
+.analytics-intro span {
+  color: #93c5fd;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.analytics-intro h2 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.analytics-intro p {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.analytics-date {
+  padding: 10px 14px;
+  border: 1px solid #6366f1;
+  border-radius: 8px;
+  color: #c7d2fe;
+  background: rgba(79, 70, 229, 0.15);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* METRIC CARDS */
+
+.analytics-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.analytics-metric-card {
+  position: relative;
+  padding: 22px;
+  background: #111827;
+  border: 1px solid #263044;
+  border-radius: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.analytics-metric-card:hover {
+  transform: translateY(-3px);
+  border-color: #475569;
+}
+
+.metric-indicator {
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+}
+
+.metric-indicator.blue {
+  background: #60a5fa;
+  box-shadow: 0 0 12px #3b82f655;
+}
+
+.metric-indicator.purple {
+  background: #a78bfa;
+  box-shadow: 0 0 12px #8b5cf655;
+}
+
+.metric-indicator.orange {
+  background: #fb923c;
+  box-shadow: 0 0 12px #f9731655;
+}
+
+.metric-indicator.green {
+  background: #4ade80;
+  box-shadow: 0 0 12px #22c55e55;
+}
+
+.analytics-metric-card p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+.analytics-metric-card h2 {
+  font-size: 30px;
+  margin: 11px 0;
+  color: #f8fafc;
+}
+
+.analytics-metric-card small {
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* CHART GRID */
+
+.analytics-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.analytics-panel {
+  min-width: 0;
+  padding: 24px;
+  background: #111827;
+  border: 1px solid #263044;
+  border-radius: 12px;
+}
+
+.analytics-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.analytics-panel-heading h3 {
+  color: #f1f5f9;
+  font-size: 16px;
+  margin: 0 0 7px;
+}
+
+.analytics-panel-heading p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* CHARTS */
+
+.analytics-chart {
+  width: 100%;
+  height: 280px;
+  min-width: 0;
+}
+
+.analytics-chart .recharts-legend-item-text,
+.analytics-status-chart .recharts-legend-item-text {
+  color: #cbd5e1 !important;
+  font-size: 12px;
+}
+
+.analytics-chart .recharts-tooltip-item,
+.analytics-status-chart .recharts-tooltip-item {
+  color: #ffffff !important;
+}
+
+.analytics-chart .recharts-pie-label-text {
+  fill: #f1f5f9;
+}
+
+.analytics-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.analytics-loading {
+  padding: 40px;
+  text-align: center;
+  background: #111827;
+  border: 1px solid #263044;
+  border-radius: 12px;
+}
+
+.analytics-loading h3 {
+  color: #f1f5f9;
+}
+
+.analytics-loading p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* INCIDENT STATUS */
+
+.analytics-status-panel {
+  margin-bottom: 5px;
+}
+
+.analytics-status-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.analytics-status-chart {
+  width: 100%;
+  height: 260px;
+  min-width: 0;
+}
+
+.analytics-status-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.analytics-status-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.analytics-status-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.analytics-status-info span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.analytics-status-info i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.analytics-status-info strong {
+  font-size: 16px;
+  color: #f8fafc;
+}
+
+.analytics-progress-track {
+  width: 100%;
+  height: 8px;
+  background: #263044;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.analytics-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.analytics-status-item small {
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .analytics-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .analytics-charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-status-layout {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .analytics-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .analytics-intro h2 {
+    font-size: 20px;
+  }
+
+  .analytics-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .analytics-metric-card {
+    padding: 15px;
+  }
+
+  .analytics-metric-card h2 {
+    font-size: 24px;
+  }
+
+  .analytics-panel {
+    padding: 16px;
+  }
+
+  .analytics-panel-heading h3 {
+    font-size: 14px;
+  }
+
+  .analytics-chart {
+    height: 250px;
+  }
+}
+
+@media (max-width: 380px) {
+  .analytics-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,89 @@
+
+/* INCIDENT ACTIONS */
+.incident-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.incident-status-select {
+  padding: 7px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  color: #1e293b;
+  font-size: 12px;
+  cursor: pointer;
+  max-width: 125px;
+}
+
+.resolve-incident-button,
+.delete-incident-button {
+  padding: 8px 11px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.resolve-incident-button {
+  background: #16a34a;
+}
+
+.resolve-incident-button:hover {
+  background: #15803d;
+}
+
+.delete-incident-button {
+  background: #dc2626;
+}
+
+.delete-incident-button:hover {
+  background: #b91c1c;
+}
+
+.incident-actions button:disabled,
+.incident-actions select:disabled,
+.modal-actions button:disabled,
+.modal-actions select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.incident-modal {
+  background: white;
+  color: #1e293b;
+  width: 100%;
+  max-width: 650px;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .incidents-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .incident-actions {
+    min-width: 260px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+}
