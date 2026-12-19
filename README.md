@@ -249,6 +249,7 @@ The following screenshots can be added to demonstrate the application's function
 
 Create a folder named `screenshots` in the project root and add your actual application screenshots.
 ![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/5910cba9477bf26508dab9b33e4e46de81227524/s7.png)
+![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/46d2a5c065c94d530179816f380ddb85667c37d9/a2.png)
 
 
 
