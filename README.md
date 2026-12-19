@@ -251,7 +251,7 @@ Create a folder named `screenshots` in the project root and add your actual appl
 ![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/5910cba9477bf26508dab9b33e4e46de81227524/s7.png)
 ![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/46d2a5c065c94d530179816f380ddb85667c37d9/a2.png)
 ![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/a2559e5a2299e23c5c76caf05e44932dde620d87/s3.png)
-
+![image alt](https://github.com/vamsibabu195/AlertGuard-MERN/blob/4b53283c9555e5611ecfa7c5b2ba4016aab75a27/s4.png)
 
 
 ## 8. AI Development Experience – Code0
