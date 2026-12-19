@@ -1,4 +1,4 @@
-# AlertGuard – MERN Stack Alert Monitoring and Incident Management System
+# AlertGuard – MERN Stack Alert Monitoring and Incident System
 
 ## 1. Project Overview
 
